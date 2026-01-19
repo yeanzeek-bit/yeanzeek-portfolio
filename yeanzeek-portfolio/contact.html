@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Contact | Yinka Ezekiel</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <div class="logo">Yinka<span>Ezekiel</span></div>
+
+    <nav>
+      <div class="hamburger" id="hamburger">
+        <div class="bar"></div>
+        <div class="bar"></div>
+        <div class="bar"></div>
+      </div>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="portfolio.html">Portfolio</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+<section class="page-hero">
+  <h1>Contact Me</h1>
+  <p>Let's talk about your project and business goals.</p>
+</section>
+
+<section class="contact-section">
+
+  <div class="contact-info">
+
+    <div class="contact-box">
+      <h3>WhatsApp</h3>
+      <p>+234 816 613 6524</p>
+      <a class="contact-link" href="https://wa.me/2348166136524" target="_blank">Chat Now</a>
+    </div>
+
+    <div class="contact-box">
+      <h3>Email</h3>
+      <p>yeanzeek@gmail.com</p>
+      <a class="contact-link" href="mailto:yeanzeek@gmail.com">Send Email</a>
+    </div>
+
+    <div class="contact-box">
+      <h3>Instagram</h3>
+      <p>@0g.69</p>
+      <a class="contact-link" href="https://instagram.com/0g.69" target="_blank">View Profile</a>
+    </div>
+
+  </div>
+
+</section>
+
+<section class="cta">
+  <h2>Ready To Start Your Project?</h2>
+  <div class="cta-btn">
+    <a class="btn" href="https://wa.me/2348166136524" target="_blank">Message Me Now</a>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Yinka Ezekiel — All Rights Reserved</p>
+</footer>
+
+<script src="js/main.js"></script>
+
+<script>
+  const hamburger = document.getElementById('hamburger');
+  const navLinks = document.getElementById('nav-links');
+
+  hamburger.addEventListener('click', () => {
+    navLinks.classList.toggle('show');
+  });
+</script>
+
+</body>
+</html>
+
